@@ -6,7 +6,7 @@
 
 - **Nama:** Riki Ramadhan
 - **NIM:** 231011400777
-- **Dosen Pengampu:** Sri Mulyati, S.Kom., M.Kom.
+- **Dosen Pengampu:** Sri Mulyati S.Kom., M.Kom.
 - **Mata Kuliah:** Pemrograman Web II
 - **Tugas:** Pertemuan 18
 
