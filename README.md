@@ -61,15 +61,15 @@ PersediaanBarang_MVC/
 
 ### 1. Form Input Data Barang
 
-![Form Input](screenshots/input.png)
+![Alt_text](input.png)
 
 ### 2. Output Data Persediaan Barang
 
-![Output Data](screenshots/output.png)
+![Alt_text](output.png)
 
 ### 3. Database
 
-![Database](screenshots/database.png)
+![Alt_text](database.png)
 
 ---
 
