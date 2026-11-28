@@ -38,7 +38,7 @@ PersediaanBarang_MVC/
 │
 ├── database.sql
 ├── index.php
-└── README.txt
+└── README.md
 ```
 
 ### Penjelasan Folder
